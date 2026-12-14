@@ -1,6 +1,6 @@
 # Clash subscription — auto-generated
-# Generated: 2026-12-13 19:03 UTC
-# Total proxies: 88
+# Generated: 2026-12-14 08:44 UTC
+# Total proxies: 115
 
 mixed-port: 7890
 allow-lan: false
@@ -8,23 +8,15 @@ mode: rule
 log-level: info
 
 proxies:
-  - name: "mn_🌻_1"
+  - name: "mn_⭐_1"
     type: "ss"
-    server: "172.111.38.72"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    server: "108.181.88.2"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "6yzcGxLalx0T"
     udp: true
 
-  - name: "mn_🦉_2"
-    type: "ss"
-    server: "38.107.226.140"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-
-  - name: "mn_🍑_3"
+  - name: "mn_🐬_2"
     type: "vmess"
     server: "67.220.85.46"
     port: 18000
@@ -33,7 +25,15 @@ proxies:
     cipher: "auto"
     udp: true
 
-  - name: "mn_🎧_4"
+  - name: "mn_🌈_3"
+    type: "ss"
+    server: "185.215.132.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+
+  - name: "mn_🦉_4"
     type: "vless"
     server: "159.89.87.21"
     port: 28190
@@ -48,7 +48,15 @@ proxies:
     alpn: ["networld_vpn-channel"]
     flow: "xtls-rprx-vision"
 
-  - name: "mn_🍓_5"
+  - name: "mn_🦊_5"
+    type: "ss"
+    server: "172.111.38.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+
+  - name: "mn_🍀_6"
     type: "vless"
     server: "204.138.145.163"
     port: 443
@@ -62,60 +70,23 @@ proxies:
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
 
-  - name: "mn_🍩_6"
+  - name: "mn_🍩_7"
     type: "vless"
     server: "188.114.98.0"
     port: 443
-    uuid: "8b10a8a5-3761-4e56-ada9-f1b989c47fde"
+    uuid: "49788819-8727-41dc-8b9d-221e45e8ef3c"
     udp: true
     tls: true
-    servername: "3.66-02.kdns.fr"
+    servername: "youtube-user1980ai.894565.xyz"
     client-fingerprint: "unsafe"
     alpn: ["http/1.1"]
-    network: "httpupgrade"
-    httpupgrade-opts:
-      path: "/75ORQgNr6jZIslIsSj"
-      host: "3.66-02.kdns.fr"
+    network: "ws"
+    ws-opts:
+      path: "/youtube-user1980ai"
+      headers:
+        Host: "youtube-user1980ai.894565.xyz"
 
-  - name: "mn_🦋_7"
-    type: "ss"
-    server: "149.40.57.134"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-
-  - name: "mn_🍩_8"
-    type: "ss"
-    server: "185.215.132.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-
-  - name: "mn_🌻_9"
-    type: "ss"
-    server: "108.181.88.2"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "6yzcGxLalx0T"
-    udp: true
-
-  - name: "mn_🦄_10"
-    type: "vless"
-    server: "23.191.200.206"
-    port: 443
-    uuid: "f3ab11c6-c728-493c-9b55-3988da769d60"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    reality-opts:
-      public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
-      short-id: ""
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-
-  - name: "mn_🍕_11"
+  - name: "mn_🌸_8"
     type: "ss"
     server: "149.40.57.135"
     port: 19999
@@ -123,7 +94,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "mn_🦉_12"
+  - name: "mn_🌊_9"
     type: "ss"
     server: "173.244.56.9"
     port: 443
@@ -131,19 +102,7 @@ proxies:
     password: "shadowsocks"
     udp: true
 
-  - name: "mn_🎲_13"
-    type: "vless"
-    server: "142.111.17.243"
-    port: 443
-    uuid: "a0cbcae7-53b0-5972-a140-c896694207c2"
-    udp: true
-    tls: true
-    servername: "www.microsoft.com"
-    reality-opts:
-      public-key: "QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw"
-      short-id: "85338d3f6157600a"
-
-  - name: "mn_🎁_14"
+  - name: "mn_🧿_10"
     type: "vless"
     server: "15.204.97.216"
     port: 23576
@@ -157,7 +116,22 @@ proxies:
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
 
-  - name: "mn_☀_15"
+  - name: "mn_🍋_11"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "fa18c8eb-32f1-474f-9b36-8f8e928a3e8c"
+    udp: true
+    tls: true
+    servername: "g1.fi-9.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["http/1.1"]
+    network: "httpupgrade"
+    httpupgrade-opts:
+      path: "/q9WtwvD6zYYH36n"
+      host: "g1.fi-9.ccwu.cc"
+
+  - name: "mn_🎯_12"
     type: "vless"
     server: "83.147.18.3"
     port: 443
@@ -171,358 +145,7 @@ proxies:
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
 
-  - name: "mn_🍩_16"
-    type: "vless"
-    server: "51.158.206.26"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    tls: true
-    servername: "fuck.rkn"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
-    flow: "xtls-rprx-vision"
-
-  - name: "mn_🌸_17"
-    type: "ss"
-    server: "185.176.204.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-
-  - name: "mn_🐼_18"
-    type: "vless"
-    server: "82.39.171.12"
-    port: 443
-    uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
-    udp: true
-    tls: true
-    servername: "yahoo.com"
-    reality-opts:
-      public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
-      short-id: "c39cc7310a"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-
-  - name: "mn_🔥_19"
-    type: "vless"
-    server: "104.164.82.74"
-    port: 443
-    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
-    udp: true
-    tls: true
-    servername: "mother-earth.fyi"
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-      short-id: ""
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-
-  - name: "mn_🥑_20"
-    type: "vless"
-    server: "edge.bookmai.com"
-    port: 443
-    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
-    udp: true
-    tls: true
-    servername: "mother-earth.fyi"
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-      short-id: ""
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-
-  - name: "mn_🐝_21"
-    type: "ss"
-    server: "82.38.31.219"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🔥_22"
-    type: "ss"
-    server: "82.38.31.66"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-    udp: true
-
-  - name: "mn_🧿_23"
-    type: "ss"
-    server: "193.29.139.168"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "QCXDxuDlTTMD7jtgHUjIoj"
-    udp: true
-
-  - name: "mn_🍄_24"
-    type: "ss"
-    server: "82.38.31.165"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-    udp: true
-
-  - name: "mn_🍒_25"
-    type: "ss"
-    server: "82.38.31.178"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_☀_26"
-    type: "ss"
-    server: "82.38.31.184"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🌈_27"
-    type: "ss"
-    server: "178.83.185.156"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-    udp: true
-
-  - name: "mn_⚡_28"
-    type: "ss"
-    server: "82.38.31.157"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-    udp: true
-
-  - name: "mn_☀_29"
-    type: "ss"
-    server: "82.38.31.194"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🍕_30"
-    type: "ss"
-    server: "82.38.31.214"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🥝_31"
-    type: "ss"
-    server: "82.38.31.195"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🎲_32"
-    type: "ss"
-    server: "82.38.31.179"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🚀_33"
-    type: "ss"
-    server: "193.29.139.235"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-    udp: true
-
-  - name: "mn_🍉_34"
-    type: "ss"
-    server: "82.38.31.62"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-    udp: true
-
-  - name: "mn_🥑_35"
-    type: "ss"
-    server: "82.38.31.46"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-    udp: true
-
-  - name: "mn_🍩_36"
-    type: "ss"
-    server: "82.38.31.185"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🐧_37"
-    type: "ss"
-    server: "82.38.31.193"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🍕_38"
-    type: "ss"
-    server: "82.38.31.198"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🍓_39"
-    type: "ss"
-    server: "79.127.184.75"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-
-  - name: "mn_🍑_40"
-    type: "ss"
-    server: "23.166.88.189"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-
-  - name: "mn_⚡_41"
-    type: "ss"
-    server: "82.38.31.35"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-    udp: true
-
-  - name: "mn_🌙_42"
-    type: "ss"
-    server: "82.38.31.199"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🍕_43"
-    type: "ss"
-    server: "193.29.139.223"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🎧_44"
-    type: "ss"
-    server: "82.38.31.202"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🐬_45"
-    type: "ss"
-    server: "82.38.31.220"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🍀_46"
-    type: "ss"
-    server: "82.38.31.215"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🎁_47"
-    type: "ss"
-    server: "82.38.31.218"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_🎧_48"
-    type: "vless"
-    server: "2.27.27.33"
-    port: 443
-    uuid: "43948542-5c01-4fc3-bf42-e339e9ca3fbe"
-    udp: true
-    tls: true
-    servername: "pimg.mycdn.me"
-    reality-opts:
-      public-key: "B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E"
-      short-id: ""
-    client-fingerprint: "random"
-    network: "xhttp"
-    xhttp-opts:
-      path: "/"
-      host: "pimg.mycdn.me"
-
-  - name: "mn_🌈_49"
-    type: "ss"
-    server: "82.38.31.183"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-
-  - name: "mn_💎_50"
-    type: "ss"
-    server: "185.164.175.81"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-
-  - name: "mn_🎲_51"
-    type: "ss"
-    server: "141.98.101.178"
-    port: 443
-    cipher: "aes-128-gcm"
-    password: "shadowsocks"
-    udp: true
-
-  - name: "mn_⭐_52"
-    type: "vless"
-    server: "2.27.27.33"
-    port: 443
-    uuid: "43948542-5c01-4fc3-bf42-e339e9ca3fbe"
-    udp: true
-    tls: true
-    servername: "pimg.mycdn.me"
-    reality-opts:
-      public-key: "B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E"
-      short-id: ""
-    network: "xhttp"
-    xhttp-opts:
-      path: "/?@MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI?ed=2048"
-      host: "pimg.mycdn.me"
-
-  - name: "mn_🐝_53"
-    type: "vless"
-    server: "191.217.215.228"
-    port: 2096
-    uuid: "fbe22815-0718-4eae-816f-e91c67d15b54"
-    udp: true
-    tls: true
-    servername: "st3b6e5.rumedia-cdn.com"
-    client-fingerprint: "firefox"
-    network: "ws"
-    ws-opts:
-      path: "/cdn/v3/live"
-      headers:
-        Host: "st3b6e5.rumedia-cdn.com"
-
-  - name: "mn_🍕_54"
+  - name: "mn_🦊_13"
     type: "vless"
     server: "62.210.91.2"
     port: 23576
@@ -536,48 +159,106 @@ proxies:
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
 
-  - name: "mn_🍄_55"
+  - name: "mn_🍕_14"
     type: "vless"
-    server: "45.145.56.45"
+    server: "edge.bookmai.com"
     port: 443
-    uuid: "c23c9520-ae93-4380-8328-921fd7bedc5f"
+    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
     udp: true
     tls: true
-    servername: "45.145.56.78"
-    client-fingerprint: "edge"
-    alpn: ["http/1.1"]
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: ""
-
-  - name: "mn_⚡_56"
-    type: "vless"
-    server: "62.93.166.155"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    servername: "cloudflare.com"
+    servername: "mother-earth.fyi"
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
 
-  - name: "mn_🍩_57"
+  - name: "mn_🌈_15"
+    type: "ss"
+    server: "198.244.201.129"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+
+  - name: "mn_🌸_16"
+    type: "ss"
+    server: "82.38.31.192"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🎁_17"
+    type: "ss"
+    server: "198.244.202.215"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+
+  - name: "mn_🔥_18"
+    type: "ss"
+    server: "64.188.98.2"
+    port: 8444
+    cipher: "2022-blake3-aes-256-gcm"
+    password: "YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:ZvE6yOKUS+F+zMe5989Mnx84et61Y37233tXqMqtSmc="
+    udp: true
+
+  - name: "mn_🍋_19"
+    type: "ss"
+    server: "82.38.31.194"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🌈_20"
+    type: "ss"
+    server: "82.38.31.184"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🐬_21"
+    type: "ss"
+    server: "82.38.31.62"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+
+  - name: "mn_🍑_22"
+    type: "ss"
+    server: "82.38.31.46"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+
+  - name: "mn_🎈_23"
+    type: "ss"
+    server: "185.176.204.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+
+  - name: "mn_🦊_24"
     type: "vless"
-    server: "62.93.166.168"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "51.158.206.26"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
     udp: true
     tls: true
-    servername: "cloudflare.com"
+    servername: "fuck.rkn"
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
     flow: "xtls-rprx-vision"
 
-  - name: "mn_⭐_58"
+  - name: "mn_🌙_25"
     type: "vless"
     server: "185.121.179.122"
     port: 443
@@ -591,249 +272,101 @@ proxies:
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
 
-  - name: "mn_🍓_59"
+  - name: "mn_🍕_26"
     type: "ss"
-    server: "35.177.221.187"
+    server: "141.98.101.178"
     port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
     udp: true
 
-  - name: "mn_🍀_60"
-    type: "vless"
-    server: "202.61.246.28"
-    port: 443
-    uuid: "4b1f802a-1004-4ab1-8f8a-a44c0cb70f87"
-    udp: true
-    tls: true
-    servername: "www.apple.com"
-    reality-opts:
-      public-key: "rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM"
-      short-id: "d7f53772804d2cd0"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-
-  - name: "mn_🔥_61"
-    type: "vless"
-    server: "144.31.171.20"
-    port: 443
-    uuid: "743064d5-f1d6-4c04-bc2d-280eb047a750"
-    udp: true
-    tls: true
-    servername: "pl2.omgcloud.ru"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: ""
-
-  - name: "mn_🦄_62"
-    type: "vless"
-    server: "durov.sky-vault.top"
-    port: 8443
-    uuid: "c53ea5e9-ed8b-4990-805d-7f1d6451426c"
-    udp: true
-    tls: true
-    servername: "durov.sky-vault.top"
-    reality-opts:
-      public-key: "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI"
-      short-id: "3cbc3d737fb9c4af"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-
-  - name: "mn_⚡_63"
-    type: "vless"
-    server: "45.86.61.133"
-    port: 443
-    uuid: "e2f3ddd0-10f1-421f-b684-4c943986da65"
-    udp: true
-    tls: true
-    servername: "deepl.com"
-    reality-opts:
-      public-key: "GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs"
-      short-id: "15affa0af66dfc79"
-    client-fingerprint: "qq"
-    flow: "xtls-rprx-vision"
-
-  - name: "mn_🦋_64"
-    type: "vless"
-    server: "5.222.1.72"
-    port: 443
-    uuid: "1b7f90cf-1fb9-4457-892a-a4c4eef01a9b"
-    udp: true
-    tls: true
-    servername: "app66.killershop.shop"
-    reality-opts:
-      public-key: "JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8"
-      short-id: "1b2a3f"
-    flow: "xtls-rprx-vision"
-
-  - name: "mn_🍓_65"
-    type: "vless"
-    server: "31.56.18.99"
-    port: 443
-    uuid: "0ef68b29-266e-4e0a-b935-eaa02975a439"
-    udp: true
-    tls: true
-    servername: "play.cloudconsole.ru"
-    reality-opts:
-      public-key: "RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8"
-      short-id: "d16188300cd57a53"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-
-  - name: "mn_🍑_66"
-    type: "vless"
-    server: "trtn.fusetea.ir"
-    port: 4545
-    uuid: "169f777d-1918-4104-ab8c-7ab9a868515d"
-    udp: true
-    tls: true
-    servername: "www.aparat.com"
-    reality-opts:
-      public-key: "NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM"
-      short-id: "1d1307693a8f18f9"
-    client-fingerprint: "chrome"
-    network: "xhttp"
-    xhttp-opts:
-      path: "/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP"
-      host: "trtn.fusetea.ir"
-
-  - name: "mn_🌊_67"
-    type: "vless"
-    server: "196.198.111.244"
-    port: 8443
-    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
-    udp: true
-    tls: true
-    servername: "6b128932-v4.cervantes.org.uk"
-    client-fingerprint: "edge"
-    flow: "xtls-rprx-vision"
-
-  - name: "mn_🥝_68"
+  - name: "mn_🎧_27"
     type: "ss"
-    server: "82.38.31.187"
+    server: "82.38.31.218"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
 
-  - name: "mn_⚡_69"
+  - name: "mn_🐼_28"
     type: "ss"
-    server: "15.237.142.154"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    server: "80.253.251.2"
+    port: 1080
+    cipher: "chacha20-ietf-poly1305"
+    password: "lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_"
     udp: true
 
-  - name: "mn_🎁_70"
+  - name: "mn_🐼_29"
     type: "ss"
-    server: "34.245.179.150"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    server: "leviko-nl5053.shopingggg.ir"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
 
-  - name: "mn_🍑_71"
+  - name: "mn_⭐_30"
+    type: "ss"
+    server: "82.38.31.220"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🍋_31"
     type: "vless"
-    server: "196.198.111.212"
-    port: 8443
-    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    server: "82.39.171.12"
+    port: 443
+    uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
     udp: true
     tls: true
-    servername: "6b128932-v4.cervantes.org.uk"
-    client-fingerprint: "edge"
-    flow: "xtls-rprx-vision"
-
-  - name: "mn_🌈_72"
-    type: "ss"
-    server: "149.88.107.74"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-
-  - name: "mn_🌊_73"
-    type: "ss"
-    server: "149.88.106.74"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-
-  - name: "mn_🧿_74"
-    type: "vless"
-    server: "188.114.98.0"
-    port: 443
-    uuid: "afa0b6da-c2a7-4938-8de4-671f16fed06e"
-    udp: true
-    tls: true
-    servername: "qqg.bsbb.cc"
-    client-fingerprint: "unsafe"
-    alpn: ["http/1.1"]
-    network: "ws"
-    ws-opts:
-      path: "/vless"
-      headers:
-        Host: "qqg.bsbb.cc"
-
-  - name: "mn_🐼_75"
-    type: "vmess"
-    server: "172.111.146.64"
-    port: 80
-    uuid: "05b8c783-7f59-47f9-9923-06a465679f6a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/vmess/"
-      headers:
-        Host: "172.111.146.64"
-
-  - name: "mn_🐢_76"
-    type: "vless"
-    server: "48.102.143.203"
-    port: 4443
-    uuid: "a6730fb5-a88f-4e9d-992d-e11d19c370d9"
-    udp: true
-    tls: true
-    servername: "www.oxaeprivett.online"
+    servername: "yahoo.com"
     reality-opts:
-      public-key: "DxSgM5rGPzP8KtabXCW6gh6TVZa6hwg3KVM_7UKoVVo"
-      short-id: "a1b2c3d4e5f602"
-    client-fingerprint: "firefox"
-    network: "xhttp"
-    xhttp-opts:
-      path: "/"
-      host: "48.102.143.203"
-
-  - name: "mn_🦉_77"
-    type: "vless"
-    server: "static.191.66.222.5.clients.your-server.de"
-    port: 443
-    uuid: "71f14140-5bbc-4168-a6dc-add200de9ea5"
-    udp: true
-    tls: true
-    servername: "TcpTlsDigikaLa.SavfaSf.iR."
+      public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
+      short-id: "c39cc7310a"
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
 
-  - name: "mn_🐧_78"
+  - name: "mn_☀_32"
     type: "ss"
-    server: "139.162.173.173"
-    port: 2072
+    server: "82.38.31.202"
+    port: 8080
     cipher: "chacha20-ietf-poly1305"
-    password: "https://t.me/Khan_aghavpn-https://t.me/Khan_aghavpn-https://t.me/Khan_aghavpn"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
 
-  - name: "mn_🎧_79"
+  - name: "mn_🦊_33"
     type: "ss"
-    server: "54.194.37.36"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    server: "82.38.31.220"
+    port: 8080
+    cipher: "chacha20-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
 
-  - name: "mn_🐧_80"
+  - name: "mn_☀_34"
+    type: "ss"
+    server: "82.38.31.217"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_⚡_35"
+    type: "ss"
+    server: "82.38.31.183"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_⚡_36"
+    type: "ss"
+    server: "82.38.31.157"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+
+  - name: "mn_🌙_37"
     type: "vless"
     server: "72.57.78.170"
     port: 443
@@ -849,64 +382,325 @@ proxies:
       path: "/_next/static/chunks/fca6e13b84a56e74-47a74c7d.js"
       host: "72.57.78.170"
 
-  - name: "mn_💎_81"
-    type: "vless"
-    server: "196.242.10.27"
+  - name: "mn_🧿_38"
+    type: "ss"
+    server: "82.38.31.187"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🍑_39"
+    type: "ss"
+    server: "82.38.31.203"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🎯_40"
+    type: "ss"
+    server: "82.38.31.179"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🐧_41"
+    type: "ss"
+    server: "82.38.31.200"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🍓_42"
+    type: "ss"
+    server: "82.38.31.66"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+
+  - name: "mn_🐢_43"
+    type: "ss"
+    server: "82.38.31.215"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🥑_44"
+    type: "ss"
+    server: "82.38.31.185"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_⭐_45"
+    type: "ss"
+    server: "178.83.185.156"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+
+  - name: "mn_🐢_46"
+    type: "ss"
+    server: "82.38.31.178"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🐢_47"
+    type: "ss"
+    server: "82.38.31.165"
     port: 443
-    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+
+  - name: "mn_🌈_48"
+    type: "vless"
+    server: "177.3.252.240"
+    port: 8443
+    uuid: "5ea74f77-96e6-447e-9f7a-4d7e6d370d3e"
     udp: true
     tls: true
-    servername: "8d3887t.nl25.h1clayd.shop"
+    servername: "hub.zadonat.net"
     reality-opts:
-      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
-      short-id: "3c32e1d148f1b29c"
+      public-key: "SL9omNDVpeF6vWnbTPI5mN6ATl1L1eiMIKYx9XF7IVI"
+      short-id: "a1ab5a56bccba12e"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
 
-  - name: "mn_🔥_82"
+  - name: "mn_🐬_49"
+    type: "ss"
+    server: "82.38.31.219"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🦄_50"
+    type: "ss"
+    server: "193.29.139.168"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "QCXDxuDlTTMD7jtgHUjIoj"
+    udp: true
+
+  - name: "mn_🐙_51"
+    type: "ss"
+    server: "82.38.31.208"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🍀_52"
+    type: "ss"
+    server: "193.29.139.223"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🎁_53"
+    type: "ss"
+    server: "82.38.31.198"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🎯_54"
+    type: "vless"
+    server: "45.145.56.45"
+    port: 443
+    uuid: "c23c9520-ae93-4380-8328-921fd7bedc5f"
+    udp: true
+    tls: true
+    servername: "45.145.56.78"
+    client-fingerprint: "edge"
+    alpn: ["http/1.1"]
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: ""
+
+  - name: "mn_🎈_55"
     type: "vless"
     server: "188.114.98.0"
     port: 443
-    uuid: "4c687ae5-3a56-4269-950c-ea7306db566d"
+    uuid: "fa18c8eb-32f1-474f-9b36-8f8e928a3e8c"
     udp: true
     tls: true
-    servername: "nevra.netvia.ir"
+    servername: "g6.fi-9.ccwu.cc"
     client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/RP1bR4aR7PwrQurkOP2EK1R"
+      host: "g6.fi-9.ccwu.cc"
+
+  - name: "mn_🐧_56"
+    type: "ss"
+    server: "82.38.31.214"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+
+  - name: "mn_🎲_57"
+    type: "vless"
+    server: "pl3.omgcloud.ru"
+    port: 443
+    uuid: "7f595d0e-3400-40f3-b375-75dc9bc23f73"
+    udp: true
+    tls: true
+    servername: "pl3.omgcloud.ru"
+    reality-opts:
+      public-key: "PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM"
+      short-id: ""
+    client-fingerprint: "edge"
+    flow: "xtls-rprx-vision"
+
+  - name: "mn_🚀_58"
+    type: "vless"
+    server: "191.217.215.228"
+    port: 2096
+    uuid: "fbe22815-0718-4eae-816f-e91c67d15b54"
+    udp: true
+    tls: true
+    servername: "st3b6e5.rumedia-cdn.com"
+    client-fingerprint: "firefox"
+    network: "ws"
+    ws-opts:
+      path: "/cdn/v3/live"
+      headers:
+        Host: "st3b6e5.rumedia-cdn.com"
+
+  - name: "mn_🐼_59"
+    type: "ss"
+    server: "23.166.88.189"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+
+  - name: "mn_🌈_60"
+    type: "vless"
+    server: "static.170.124.222.5.clients.your-server.de"
+    port: 443
+    uuid: "faa8f38d-6dba-40da-a4db-fec09c5b8b7f"
+    udp: true
+    tls: true
+    servername: "static.20.195.156.178.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn: ["h2", "http/1.1"]
+    flow: "xtls-rprx-vision"
+
+  - name: "mn_🦊_61"
+    type: "ss"
+    server: "185.164.175.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+
+  - name: "mn_🚀_62"
+    type: "vless"
+    server: "179.254.166.8"
+    port: 443
+    uuid: "ae63fc82-33cf-4e57-abf1-431067ee54ff"
+    udp: true
+    tls: true
+    servername: "rankbackoff.cleanfoodshop.org"
+    client-fingerprint: "chrome"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
+
+  - name: "mn_🌻_63"
+    type: "vless"
+    server: "trtn.fusetea.ir"
+    port: 4545
+    uuid: "cc7d7117-bfcc-447a-a985-90549ba4ddb6"
+    udp: true
+    tls: true
+    servername: "www.aparat.com"
+    reality-opts:
+      public-key: "NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM"
+      short-id: "1d1307693a8f18f9"
+    client-fingerprint: "chrome"
     network: "xhttp"
     xhttp-opts:
       path: "/"
-      host: "nevra.netvia.ir"
+      host: "trtn.fusetea.ir"
 
-  - name: "mn_☀_83"
+  - name: "mn_🌙_64"
     type: "ss"
-    server: "139.162.173.173"
-    port: 65535
+    server: "193.29.139.235"
+    port: 443
     cipher: "chacha20-ietf-poly1305"
-    password: "https://t.me/Khan_aghavpn-https://t.me/Khan_aghavpn-https://t.me/Khan_aghavpn"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
     udp: true
 
-  - name: "mn_🍒_84"
+  - name: "mn_🎲_65"
     type: "vless"
-    server: "104.17.145.145"
-    port: 2083
-    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    server: "45.86.61.133"
+    port: 443
+    uuid: "e2f3ddd0-10f1-421f-b684-4c943986da65"
     udp: true
     tls: true
-    servername: "site.check-looks.space"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "site.check-looks.space"
+    servername: "deepl.com"
+    reality-opts:
+      public-key: "GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs"
+      short-id: "15affa0af66dfc79"
+    client-fingerprint: "qq"
+    flow: "xtls-rprx-vision"
 
-  - name: "mn_🦄_85"
-    type: "ss"
-    server: "15.188.127.5"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+  - name: "mn_🌈_66"
+    type: "vless"
+    server: "196.198.111.244"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
     udp: true
+    tls: true
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "edge"
+    flow: "xtls-rprx-vision"
 
-  - name: "mn_🍉_86"
+  - name: "mn_🌻_67"
+    type: "vless"
+    server: "durov.sky-vault.top"
+    port: 8443
+    uuid: "c53ea5e9-ed8b-4990-805d-7f1d6451426c"
+    udp: true
+    tls: true
+    servername: "durov.sky-vault.top"
+    reality-opts:
+      public-key: "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI"
+      short-id: "3cbc3d737fb9c4af"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+
+  - name: "mn_🎲_68"
+    type: "vless"
+    server: "179.254.166.7"
+    port: 443
+    uuid: "a5ab68e6-705d-4df6-af68-a6968d11f0bb"
+    udp: true
+    tls: true
+    servername: "slotsecondary.cleanfoodshop.org"
+    client-fingerprint: "chrome"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
+
+  - name: "mn_🔥_69"
     type: "vless"
     server: "188.114.98.0"
     port: 443
@@ -922,30 +716,676 @@ proxies:
       headers:
         Host: "jp3.yohototo.top"
 
+  - name: "mn_🦄_70"
+    type: "ss"
+    server: "149.88.107.74"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+
+  - name: "mn_🐧_71"
+    type: "vless"
+    server: "202.61.246.28"
+    port: 443
+    uuid: "4b1f802a-1004-4ab1-8f8a-a44c0cb70f87"
+    udp: true
+    tls: true
+    servername: "www.apple.com"
+    reality-opts:
+      public-key: "rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM"
+      short-id: "d7f53772804d2cd0"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+
+  - name: "mn_🦄_72"
+    type: "vless"
+    server: "pl9.h1cloud.net"
+    port: 25945
+    uuid: "eb49d7c0-b97f-470a-86eb-323587467980"
+    udp: true
+    tls: true
+    servername: "cdn-pl.floweb.club"
+    reality-opts:
+      public-key: "KYtJJ_vpgfSod4XHA1vFE4_xe5nABx5_jel5P-asd2U"
+      short-id: "022706ea9525069e"
+    client-fingerprint: "chrome"
+    network: "xhttp"
+    xhttp-opts:
+      path: "/assets/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      host: "pl9.h1cloud.net"
+
+  - name: "mn_🎈_73"
+    type: "ss"
+    server: "149.88.106.74"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+
+  - name: "mn_🍓_74"
+    type: "vless"
+    server: "196.198.111.212"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    udp: true
+    tls: true
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "edge"
+    flow: "xtls-rprx-vision"
+
+  - name: "mn_🍋_75"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "unsafe"
+    alpn: ["http/1.1"]
+    network: "ws"
+    ws-opts:
+      path: "tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+
+  - name: "mn_🌸_76"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "afa0b6da-c2a7-4938-8de4-671f16fed06e"
+    udp: true
+    tls: true
+    servername: "qqg.bsbb.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["http/1.1"]
+    network: "ws"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "qqg.bsbb.cc"
+
+  - name: "mn_🍩_77"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "fa18c8eb-32f1-474f-9b36-8f8e928a3e8c"
+    udp: true
+    tls: true
+    servername: "t7.20260926-1x.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/RP1bR4aR7PwrQurkOP2EK1R"
+      host: "t7.20260926-1x.ccwu.cc"
+
+  - name: "mn_🌈_78"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "k0.huangshang.hidns.co"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "k0.huangshang.hidns.co"
+
+  - name: "mn_🐼_79"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "u8.iran.kz.ci"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "u8.iran.kz.ci"
+
+  - name: "mn_🪐_80"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "hh.1xu.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "hh.1xu.ccwu.cc"
+
+  - name: "mn_🐧_81"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "7f7170aa-567b-49d6-af23-9b9eec82a0bb"
+    udp: true
+    tls: true
+    servername: "y2.xxd-8.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/8cmzT1ynu031eIgNw"
+      host: "y2.xxd-8.ccwu.cc"
+
+  - name: "mn_💎_82"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "u1.iran.kz.ci"
+    client-fingerprint: "unsafe"
+    alpn: ["h2"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/fI7TY8M4lXR0IYNj2zxFS6"
+      host: "u1.iran.kz.ci"
+
+  - name: "mn_🚀_83"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "h3.1xu.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "h3.1xu.ccwu.cc"
+
+  - name: "mn_🍋_84"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "k3.huangshang.hidns.co"
+    client-fingerprint: "unsafe"
+    alpn: ["h2"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/fI7TY8M4lXR0IYNj2zxFS6"
+      host: "k3.huangshang.hidns.co"
+
+  - name: "mn_🍕_85"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "h1.1xu.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "h1.1xu.ccwu.cc"
+
+  - name: "mn_⚡_86"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "u5.0k0.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "u5.0k0.ccwu.cc"
+
   - name: "mn_🐼_87"
     type: "vless"
-    server: "sync.2ml.bid"
+    server: "188.114.98.0"
     port: 443
-    uuid: "8344360f-0349-4784-a19f-33fd92e89389"
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
     udp: true
     tls: true
-    servername: "sync.2ml.bid"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "v3-direct"
+    servername: "k9.huangshang.hidns.co"
+    client-fingerprint: "unsafe"
+    alpn: ["h2"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/fI7TY8M4lXR0IYNj2zxFS6"
+      host: "k9.huangshang.hidns.co"
 
-  - name: "mn_🍀_88"
+  - name: "mn_🍑_88"
     type: "vless"
-    server: "179.254.166.7"
+    server: "188.114.98.0"
     port: 443
-    uuid: "a5ab68e6-705d-4df6-af68-a6968d11f0bb"
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
     udp: true
     tls: true
-    servername: "slotsecondary.cleanfoodshop.org"
+    servername: "u1.0k0.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "u1.0k0.ccwu.cc"
+
+  - name: "mn_🍕_89"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "k2.huangshang.hidns.co"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "k2.huangshang.hidns.co"
+
+  - name: "mn_🧿_90"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "u2.iran.kz.ci"
+    client-fingerprint: "unsafe"
+    alpn: ["h2"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/fI7TY8M4lXR0IYNj2zxFS6"
+      host: "u2.iran.kz.ci"
+
+  - name: "mn_🍓_91"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "k5.huangshang.hidns.co"
+    client-fingerprint: "unsafe"
+    alpn: ["h2"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/fI7TY8M4lXR0IYNj2zxFS6"
+      host: "k5.huangshang.hidns.co"
+
+  - name: "mn_🐙_92"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "h0.1xu.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "h0.1xu.ccwu.cc"
+
+  - name: "mn_⚡_93"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "u9.iran.kz.ci"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "u9.iran.kz.ci"
+
+  - name: "mn_🎈_94"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "cdadc682-9df7-430e-98be-783e2ca69e1d"
+    udp: true
+    tls: true
+    servername: "u3.000000801.kdns.fr"
+    client-fingerprint: "unsafe"
+    alpn: ["h2"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/K7BtVUJNWOKZxAoPo"
+      host: "u3.000000801.kdns.fr"
+
+  - name: "mn_🐧_95"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "k4.huangshang.hidns.co"
+    client-fingerprint: "unsafe"
+    alpn: ["h2"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/fI7TY8M4lXR0IYNj2zxFS6"
+      host: "k4.huangshang.hidns.co"
+
+  - name: "mn_🐝_96"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "u9.0k0.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h2"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/fI7TY8M4lXR0IYNj2zxFS6"
+      host: "u9.0k0.ccwu.cc"
+
+  - name: "mn_🥝_97"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "k6.huangshang.hidns.co"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "k6.huangshang.hidns.co"
+
+  - name: "mn_🪐_98"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "u5.iran.kz.ci"
+    client-fingerprint: "unsafe"
+    alpn: ["h2"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/fI7TY8M4lXR0IYNj2zxFS6"
+      host: "u5.iran.kz.ci"
+
+  - name: "mn_🌊_99"
+    type: "vless"
+    server: "196.242.10.27"
+    port: 443
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    udp: true
+    tls: true
+    servername: "8d3887t.nl25.h1clayd.shop"
+    reality-opts:
+      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
+      short-id: "3c32e1d148f1b29c"
+
+  - name: "mn_🎧_100"
+    type: "vless"
+    server: "104.17.145.145"
+    port: 2083
+    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    udp: true
+    tls: true
+    servername: "site.check-looks.space"
     client-fingerprint: "chrome"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "site.check-looks.space"
+
+  - name: "mn_🔥_101"
+    type: "vless"
+    server: "172.64.150.13"
+    port: 2083
+    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    udp: true
+    tls: true
+    servername: "site.check-looks.space"
+    client-fingerprint: "edge"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "site.check-looks.space"
+
+  - name: "mn_🍄_102"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "u4.iran.kz.ci"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "u4.iran.kz.ci"
+
+  - name: "mn_💎_103"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "u3.iran.kz.ci"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "u3.iran.kz.ci"
+
+  - name: "mn_🍒_104"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "k8.huangshang.hidns.co"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "k8.huangshang.hidns.co"
+
+  - name: "mn_🐝_105"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "9f0ae76a-6afb-4ac4-b545-1a25f01d594e"
+    udp: true
+    tls: true
+    servername: "n4.x99999999x-s.kdns.fr"
+    client-fingerprint: "unsafe"
+    alpn: ["h2"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/ZDHKVKJ11njw4WRzm"
+      host: "n4.x99999999x-s.kdns.fr"
+
+  - name: "mn_💎_106"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "9f0ae76a-6afb-4ac4-b545-1a25f01d594e"
+    udp: true
+    tls: true
+    servername: "n6.x99999999x-s.kdns.fr"
+    client-fingerprint: "unsafe"
+    alpn: ["h2"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/ZDHKVKJ11njw4WRzm"
+      host: "n6.x99999999x-s.kdns.fr"
+
+  - name: "mn_💎_107"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98"
+    udp: true
+    tls: true
+    servername: "n8.20260926-0x.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h2"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/AozDlm8vdx5TeTj38r93CTVX"
+      host: "n8.20260926-0x.ccwu.cc"
+
+  - name: "mn_🍄_108"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "ca1c6afd-ec5c-4784-a1c8-9730b9b8d745"
+    udp: true
+    tls: true
+    servername: "u3.0k0.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/kF81GTyEIKl5kCFh9lbczbn"
+      host: "u3.0k0.ccwu.cc"
+
+  - name: "mn_🚀_109"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "e7a235f3-0255-4b62-9155-53d1fcb79e2e"
+    udp: true
+    tls: true
+    servername: "g7.c0-8.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/dJTZFccXsg4w7D2445t"
+      host: "g7.c0-8.ccwu.cc"
+
+  - name: "mn_🍉_110"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98"
+    udp: true
+    tls: true
+    servername: "t9.205550555.xyz"
+    client-fingerprint: "unsafe"
+    network: "xhttp"
+    xhttp-opts:
+      path: "/dJTZFccXsg4w7D2445t"
+      host: "t9.205550555.xyz"
+
+  - name: "mn_🐝_111"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98"
+    udp: true
+    tls: true
+    servername: "n1.20260926-0x.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/dJTZFccXsg4w7D2445t"
+      host: "n1.20260926-0x.ccwu.cc"
+
+  - name: "mn_🐝_112"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "e7a235f3-0255-4b62-9155-53d1fcb79e2e"
+    udp: true
+    tls: true
+    servername: "b8.c0-8.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/dJTZFccXsg4w7D2445t"
+      host: "b8.c0-8.ccwu.cc"
+
+  - name: "mn_🍑_113"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98"
+    udp: true
+    tls: true
+    servername: "y5.20260926-0x.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/dJTZFccXsg4w7D2445t"
+      host: "y5.20260926-0x.ccwu.cc"
+
+  - name: "mn_🦊_114"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98"
+    udp: true
+    tls: true
+    servername: "g8.c0-8.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/dJTZFccXsg4w7D2445t"
+      host: "g8.c0-8.ccwu.cc"
+
+  - name: "mn_🥝_115"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "0f82ba4b-3a55-468d-bb89-ec2e25e21699"
+    udp: true
+    tls: true
+    servername: "y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc"
+    client-fingerprint: "unsafe"
+    alpn: ["h3"]
+    network: "xhttp"
+    xhttp-opts:
+      path: "/8cmzT1ynu031eIgNw"
+      host: "y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc"
 
 proxy-groups:
   - name: "AUTO"
@@ -953,187 +1393,241 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - "mn_\ud83c\udf3b_1"
-      - "mn_\ud83e\udd89_2"
-      - "mn_\ud83c\udf51_3"
-      - "mn_\ud83c\udfa7_4"
-      - "mn_\ud83c\udf53_5"
-      - "mn_\ud83c\udf69_6"
-      - "mn_\ud83e\udd8b_7"
-      - "mn_\ud83c\udf69_8"
-      - "mn_\ud83c\udf3b_9"
-      - "mn_\ud83e\udd84_10"
-      - "mn_\ud83c\udf55_11"
-      - "mn_\ud83e\udd89_12"
-      - "mn_\ud83c\udfb2_13"
-      - "mn_\ud83c\udf81_14"
-      - "mn_\u2600_15"
-      - "mn_\ud83c\udf69_16"
-      - "mn_\ud83c\udf38_17"
-      - "mn_\ud83d\udc3c_18"
-      - "mn_\ud83d\udd25_19"
-      - "mn_\ud83e\udd51_20"
-      - "mn_\ud83d\udc1d_21"
-      - "mn_\ud83d\udd25_22"
-      - "mn_\ud83e\uddff_23"
-      - "mn_\ud83c\udf44_24"
-      - "mn_\ud83c\udf52_25"
-      - "mn_\u2600_26"
-      - "mn_\ud83c\udf08_27"
-      - "mn_\u26a1_28"
-      - "mn_\u2600_29"
-      - "mn_\ud83c\udf55_30"
-      - "mn_\ud83e\udd5d_31"
-      - "mn_\ud83c\udfb2_32"
-      - "mn_\ud83d\ude80_33"
-      - "mn_\ud83c\udf49_34"
-      - "mn_\ud83e\udd51_35"
-      - "mn_\ud83c\udf69_36"
-      - "mn_\ud83d\udc27_37"
-      - "mn_\ud83c\udf55_38"
-      - "mn_\ud83c\udf53_39"
-      - "mn_\ud83c\udf51_40"
-      - "mn_\u26a1_41"
-      - "mn_\ud83c\udf19_42"
-      - "mn_\ud83c\udf55_43"
-      - "mn_\ud83c\udfa7_44"
-      - "mn_\ud83d\udc2c_45"
-      - "mn_\ud83c\udf40_46"
-      - "mn_\ud83c\udf81_47"
-      - "mn_\ud83c\udfa7_48"
-      - "mn_\ud83c\udf08_49"
-      - "mn_\ud83d\udc8e_50"
-      - "mn_\ud83c\udfb2_51"
-      - "mn_\u2b50_52"
-      - "mn_\ud83d\udc1d_53"
-      - "mn_\ud83c\udf55_54"
-      - "mn_\ud83c\udf44_55"
-      - "mn_\u26a1_56"
-      - "mn_\ud83c\udf69_57"
-      - "mn_\u2b50_58"
-      - "mn_\ud83c\udf53_59"
-      - "mn_\ud83c\udf40_60"
-      - "mn_\ud83d\udd25_61"
-      - "mn_\ud83e\udd84_62"
-      - "mn_\u26a1_63"
-      - "mn_\ud83e\udd8b_64"
-      - "mn_\ud83c\udf53_65"
-      - "mn_\ud83c\udf51_66"
-      - "mn_\ud83c\udf0a_67"
-      - "mn_\ud83e\udd5d_68"
-      - "mn_\u26a1_69"
-      - "mn_\ud83c\udf81_70"
-      - "mn_\ud83c\udf51_71"
-      - "mn_\ud83c\udf08_72"
-      - "mn_\ud83c\udf0a_73"
-      - "mn_\ud83e\uddff_74"
-      - "mn_\ud83d\udc3c_75"
-      - "mn_\ud83d\udc22_76"
-      - "mn_\ud83e\udd89_77"
-      - "mn_\ud83d\udc27_78"
-      - "mn_\ud83c\udfa7_79"
-      - "mn_\ud83d\udc27_80"
-      - "mn_\ud83d\udc8e_81"
-      - "mn_\ud83d\udd25_82"
-      - "mn_\u2600_83"
-      - "mn_\ud83c\udf52_84"
-      - "mn_\ud83e\udd84_85"
-      - "mn_\ud83c\udf49_86"
+      - "mn_\u2b50_1"
+      - "mn_\ud83d\udc2c_2"
+      - "mn_\ud83c\udf08_3"
+      - "mn_\ud83e\udd89_4"
+      - "mn_\ud83e\udd8a_5"
+      - "mn_\ud83c\udf40_6"
+      - "mn_\ud83c\udf69_7"
+      - "mn_\ud83c\udf38_8"
+      - "mn_\ud83c\udf0a_9"
+      - "mn_\ud83e\uddff_10"
+      - "mn_\ud83c\udf4b_11"
+      - "mn_\ud83c\udfaf_12"
+      - "mn_\ud83e\udd8a_13"
+      - "mn_\ud83c\udf55_14"
+      - "mn_\ud83c\udf08_15"
+      - "mn_\ud83c\udf38_16"
+      - "mn_\ud83c\udf81_17"
+      - "mn_\ud83d\udd25_18"
+      - "mn_\ud83c\udf4b_19"
+      - "mn_\ud83c\udf08_20"
+      - "mn_\ud83d\udc2c_21"
+      - "mn_\ud83c\udf51_22"
+      - "mn_\ud83c\udf88_23"
+      - "mn_\ud83e\udd8a_24"
+      - "mn_\ud83c\udf19_25"
+      - "mn_\ud83c\udf55_26"
+      - "mn_\ud83c\udfa7_27"
+      - "mn_\ud83d\udc3c_28"
+      - "mn_\ud83d\udc3c_29"
+      - "mn_\u2b50_30"
+      - "mn_\ud83c\udf4b_31"
+      - "mn_\u2600_32"
+      - "mn_\ud83e\udd8a_33"
+      - "mn_\u2600_34"
+      - "mn_\u26a1_35"
+      - "mn_\u26a1_36"
+      - "mn_\ud83c\udf19_37"
+      - "mn_\ud83e\uddff_38"
+      - "mn_\ud83c\udf51_39"
+      - "mn_\ud83c\udfaf_40"
+      - "mn_\ud83d\udc27_41"
+      - "mn_\ud83c\udf53_42"
+      - "mn_\ud83d\udc22_43"
+      - "mn_\ud83e\udd51_44"
+      - "mn_\u2b50_45"
+      - "mn_\ud83d\udc22_46"
+      - "mn_\ud83d\udc22_47"
+      - "mn_\ud83c\udf08_48"
+      - "mn_\ud83d\udc2c_49"
+      - "mn_\ud83e\udd84_50"
+      - "mn_\ud83d\udc19_51"
+      - "mn_\ud83c\udf40_52"
+      - "mn_\ud83c\udf81_53"
+      - "mn_\ud83c\udfaf_54"
+      - "mn_\ud83c\udf88_55"
+      - "mn_\ud83d\udc27_56"
+      - "mn_\ud83c\udfb2_57"
+      - "mn_\ud83d\ude80_58"
+      - "mn_\ud83d\udc3c_59"
+      - "mn_\ud83c\udf08_60"
+      - "mn_\ud83e\udd8a_61"
+      - "mn_\ud83d\ude80_62"
+      - "mn_\ud83c\udf3b_63"
+      - "mn_\ud83c\udf19_64"
+      - "mn_\ud83c\udfb2_65"
+      - "mn_\ud83c\udf08_66"
+      - "mn_\ud83c\udf3b_67"
+      - "mn_\ud83c\udfb2_68"
+      - "mn_\ud83d\udd25_69"
+      - "mn_\ud83e\udd84_70"
+      - "mn_\ud83d\udc27_71"
+      - "mn_\ud83e\udd84_72"
+      - "mn_\ud83c\udf88_73"
+      - "mn_\ud83c\udf53_74"
+      - "mn_\ud83c\udf4b_75"
+      - "mn_\ud83c\udf38_76"
+      - "mn_\ud83c\udf69_77"
+      - "mn_\ud83c\udf08_78"
+      - "mn_\ud83d\udc3c_79"
+      - "mn_\ud83e\ude90_80"
+      - "mn_\ud83d\udc27_81"
+      - "mn_\ud83d\udc8e_82"
+      - "mn_\ud83d\ude80_83"
+      - "mn_\ud83c\udf4b_84"
+      - "mn_\ud83c\udf55_85"
+      - "mn_\u26a1_86"
       - "mn_\ud83d\udc3c_87"
-      - "mn_\ud83c\udf40_88"
+      - "mn_\ud83c\udf51_88"
+      - "mn_\ud83c\udf55_89"
+      - "mn_\ud83e\uddff_90"
+      - "mn_\ud83c\udf53_91"
+      - "mn_\ud83d\udc19_92"
+      - "mn_\u26a1_93"
+      - "mn_\ud83c\udf88_94"
+      - "mn_\ud83d\udc27_95"
+      - "mn_\ud83d\udc1d_96"
+      - "mn_\ud83e\udd5d_97"
+      - "mn_\ud83e\ude90_98"
+      - "mn_\ud83c\udf0a_99"
+      - "mn_\ud83c\udfa7_100"
+      - "mn_\ud83d\udd25_101"
+      - "mn_\ud83c\udf44_102"
+      - "mn_\ud83d\udc8e_103"
+      - "mn_\ud83c\udf52_104"
+      - "mn_\ud83d\udc1d_105"
+      - "mn_\ud83d\udc8e_106"
+      - "mn_\ud83d\udc8e_107"
+      - "mn_\ud83c\udf44_108"
+      - "mn_\ud83d\ude80_109"
+      - "mn_\ud83c\udf49_110"
+      - "mn_\ud83d\udc1d_111"
+      - "mn_\ud83d\udc1d_112"
+      - "mn_\ud83c\udf51_113"
+      - "mn_\ud83e\udd8a_114"
+      - "mn_\ud83e\udd5d_115"
 
   - name: "PROXY"
     type: select
     proxies:
       - "AUTO"
-      - "mn_\ud83c\udf3b_1"
-      - "mn_\ud83e\udd89_2"
-      - "mn_\ud83c\udf51_3"
-      - "mn_\ud83c\udfa7_4"
-      - "mn_\ud83c\udf53_5"
-      - "mn_\ud83c\udf69_6"
-      - "mn_\ud83e\udd8b_7"
-      - "mn_\ud83c\udf69_8"
-      - "mn_\ud83c\udf3b_9"
-      - "mn_\ud83e\udd84_10"
-      - "mn_\ud83c\udf55_11"
-      - "mn_\ud83e\udd89_12"
-      - "mn_\ud83c\udfb2_13"
-      - "mn_\ud83c\udf81_14"
-      - "mn_\u2600_15"
-      - "mn_\ud83c\udf69_16"
-      - "mn_\ud83c\udf38_17"
-      - "mn_\ud83d\udc3c_18"
-      - "mn_\ud83d\udd25_19"
-      - "mn_\ud83e\udd51_20"
-      - "mn_\ud83d\udc1d_21"
-      - "mn_\ud83d\udd25_22"
-      - "mn_\ud83e\uddff_23"
-      - "mn_\ud83c\udf44_24"
-      - "mn_\ud83c\udf52_25"
-      - "mn_\u2600_26"
-      - "mn_\ud83c\udf08_27"
-      - "mn_\u26a1_28"
-      - "mn_\u2600_29"
-      - "mn_\ud83c\udf55_30"
-      - "mn_\ud83e\udd5d_31"
-      - "mn_\ud83c\udfb2_32"
-      - "mn_\ud83d\ude80_33"
-      - "mn_\ud83c\udf49_34"
-      - "mn_\ud83e\udd51_35"
-      - "mn_\ud83c\udf69_36"
-      - "mn_\ud83d\udc27_37"
-      - "mn_\ud83c\udf55_38"
-      - "mn_\ud83c\udf53_39"
-      - "mn_\ud83c\udf51_40"
-      - "mn_\u26a1_41"
-      - "mn_\ud83c\udf19_42"
-      - "mn_\ud83c\udf55_43"
-      - "mn_\ud83c\udfa7_44"
-      - "mn_\ud83d\udc2c_45"
-      - "mn_\ud83c\udf40_46"
-      - "mn_\ud83c\udf81_47"
-      - "mn_\ud83c\udfa7_48"
-      - "mn_\ud83c\udf08_49"
-      - "mn_\ud83d\udc8e_50"
-      - "mn_\ud83c\udfb2_51"
-      - "mn_\u2b50_52"
-      - "mn_\ud83d\udc1d_53"
-      - "mn_\ud83c\udf55_54"
-      - "mn_\ud83c\udf44_55"
-      - "mn_\u26a1_56"
-      - "mn_\ud83c\udf69_57"
-      - "mn_\u2b50_58"
-      - "mn_\ud83c\udf53_59"
-      - "mn_\ud83c\udf40_60"
-      - "mn_\ud83d\udd25_61"
-      - "mn_\ud83e\udd84_62"
-      - "mn_\u26a1_63"
-      - "mn_\ud83e\udd8b_64"
-      - "mn_\ud83c\udf53_65"
-      - "mn_\ud83c\udf51_66"
-      - "mn_\ud83c\udf0a_67"
-      - "mn_\ud83e\udd5d_68"
-      - "mn_\u26a1_69"
-      - "mn_\ud83c\udf81_70"
-      - "mn_\ud83c\udf51_71"
-      - "mn_\ud83c\udf08_72"
-      - "mn_\ud83c\udf0a_73"
-      - "mn_\ud83e\uddff_74"
-      - "mn_\ud83d\udc3c_75"
-      - "mn_\ud83d\udc22_76"
-      - "mn_\ud83e\udd89_77"
-      - "mn_\ud83d\udc27_78"
-      - "mn_\ud83c\udfa7_79"
-      - "mn_\ud83d\udc27_80"
-      - "mn_\ud83d\udc8e_81"
-      - "mn_\ud83d\udd25_82"
-      - "mn_\u2600_83"
-      - "mn_\ud83c\udf52_84"
-      - "mn_\ud83e\udd84_85"
-      - "mn_\ud83c\udf49_86"
+      - "mn_\u2b50_1"
+      - "mn_\ud83d\udc2c_2"
+      - "mn_\ud83c\udf08_3"
+      - "mn_\ud83e\udd89_4"
+      - "mn_\ud83e\udd8a_5"
+      - "mn_\ud83c\udf40_6"
+      - "mn_\ud83c\udf69_7"
+      - "mn_\ud83c\udf38_8"
+      - "mn_\ud83c\udf0a_9"
+      - "mn_\ud83e\uddff_10"
+      - "mn_\ud83c\udf4b_11"
+      - "mn_\ud83c\udfaf_12"
+      - "mn_\ud83e\udd8a_13"
+      - "mn_\ud83c\udf55_14"
+      - "mn_\ud83c\udf08_15"
+      - "mn_\ud83c\udf38_16"
+      - "mn_\ud83c\udf81_17"
+      - "mn_\ud83d\udd25_18"
+      - "mn_\ud83c\udf4b_19"
+      - "mn_\ud83c\udf08_20"
+      - "mn_\ud83d\udc2c_21"
+      - "mn_\ud83c\udf51_22"
+      - "mn_\ud83c\udf88_23"
+      - "mn_\ud83e\udd8a_24"
+      - "mn_\ud83c\udf19_25"
+      - "mn_\ud83c\udf55_26"
+      - "mn_\ud83c\udfa7_27"
+      - "mn_\ud83d\udc3c_28"
+      - "mn_\ud83d\udc3c_29"
+      - "mn_\u2b50_30"
+      - "mn_\ud83c\udf4b_31"
+      - "mn_\u2600_32"
+      - "mn_\ud83e\udd8a_33"
+      - "mn_\u2600_34"
+      - "mn_\u26a1_35"
+      - "mn_\u26a1_36"
+      - "mn_\ud83c\udf19_37"
+      - "mn_\ud83e\uddff_38"
+      - "mn_\ud83c\udf51_39"
+      - "mn_\ud83c\udfaf_40"
+      - "mn_\ud83d\udc27_41"
+      - "mn_\ud83c\udf53_42"
+      - "mn_\ud83d\udc22_43"
+      - "mn_\ud83e\udd51_44"
+      - "mn_\u2b50_45"
+      - "mn_\ud83d\udc22_46"
+      - "mn_\ud83d\udc22_47"
+      - "mn_\ud83c\udf08_48"
+      - "mn_\ud83d\udc2c_49"
+      - "mn_\ud83e\udd84_50"
+      - "mn_\ud83d\udc19_51"
+      - "mn_\ud83c\udf40_52"
+      - "mn_\ud83c\udf81_53"
+      - "mn_\ud83c\udfaf_54"
+      - "mn_\ud83c\udf88_55"
+      - "mn_\ud83d\udc27_56"
+      - "mn_\ud83c\udfb2_57"
+      - "mn_\ud83d\ude80_58"
+      - "mn_\ud83d\udc3c_59"
+      - "mn_\ud83c\udf08_60"
+      - "mn_\ud83e\udd8a_61"
+      - "mn_\ud83d\ude80_62"
+      - "mn_\ud83c\udf3b_63"
+      - "mn_\ud83c\udf19_64"
+      - "mn_\ud83c\udfb2_65"
+      - "mn_\ud83c\udf08_66"
+      - "mn_\ud83c\udf3b_67"
+      - "mn_\ud83c\udfb2_68"
+      - "mn_\ud83d\udd25_69"
+      - "mn_\ud83e\udd84_70"
+      - "mn_\ud83d\udc27_71"
+      - "mn_\ud83e\udd84_72"
+      - "mn_\ud83c\udf88_73"
+      - "mn_\ud83c\udf53_74"
+      - "mn_\ud83c\udf4b_75"
+      - "mn_\ud83c\udf38_76"
+      - "mn_\ud83c\udf69_77"
+      - "mn_\ud83c\udf08_78"
+      - "mn_\ud83d\udc3c_79"
+      - "mn_\ud83e\ude90_80"
+      - "mn_\ud83d\udc27_81"
+      - "mn_\ud83d\udc8e_82"
+      - "mn_\ud83d\ude80_83"
+      - "mn_\ud83c\udf4b_84"
+      - "mn_\ud83c\udf55_85"
+      - "mn_\u26a1_86"
       - "mn_\ud83d\udc3c_87"
-      - "mn_\ud83c\udf40_88"
+      - "mn_\ud83c\udf51_88"
+      - "mn_\ud83c\udf55_89"
+      - "mn_\ud83e\uddff_90"
+      - "mn_\ud83c\udf53_91"
+      - "mn_\ud83d\udc19_92"
+      - "mn_\u26a1_93"
+      - "mn_\ud83c\udf88_94"
+      - "mn_\ud83d\udc27_95"
+      - "mn_\ud83d\udc1d_96"
+      - "mn_\ud83e\udd5d_97"
+      - "mn_\ud83e\ude90_98"
+      - "mn_\ud83c\udf0a_99"
+      - "mn_\ud83c\udfa7_100"
+      - "mn_\ud83d\udd25_101"
+      - "mn_\ud83c\udf44_102"
+      - "mn_\ud83d\udc8e_103"
+      - "mn_\ud83c\udf52_104"
+      - "mn_\ud83d\udc1d_105"
+      - "mn_\ud83d\udc8e_106"
+      - "mn_\ud83d\udc8e_107"
+      - "mn_\ud83c\udf44_108"
+      - "mn_\ud83d\ude80_109"
+      - "mn_\ud83c\udf49_110"
+      - "mn_\ud83d\udc1d_111"
+      - "mn_\ud83d\udc1d_112"
+      - "mn_\ud83c\udf51_113"
+      - "mn_\ud83e\udd8a_114"
+      - "mn_\ud83e\udd5d_115"
 
 rules:
   - MATCH,AUTO
