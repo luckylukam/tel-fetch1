@@ -837,6 +837,25 @@ _XRAY_VMESS_SECURITY = {"auto", "aes-128-gcm", "chacha20-poly1305", "none", "zer
 
 
 def clash_proxy_to_xray_outbound(proxy: dict, tag: str) -> dict | None:
+    """Current Xray wants flat "settings": no more vnext[] / servers[] / users[]."""
+    ob = _legacy_xray_outbound(proxy, tag)
+    if not ob:
+        return ob
+    settings = ob.get("settings") or {}
+    nested = settings.get("vnext") or settings.get("servers")
+    if nested:
+        flat = dict(nested[0])
+        users = flat.pop("users", None)
+        if users:
+            flat.update(users[0])
+        ob["settings"] = flat
+    tls = (ob.get("streamSettings") or {}).get("tlsSettings")
+    if tls:
+        tls.pop("allowInsecure", None)      # removed from Xray
+    return ob
+
+
+def _legacy_xray_outbound(proxy: dict, tag: str) -> dict | None:
     """Clash-style proxy dict -> raw Xray outbound (vmess / vless / trojan / shadowsocks)."""
     ptype   = str(proxy.get("type", "")).lower()
     host    = str(proxy.get("server", ""))
